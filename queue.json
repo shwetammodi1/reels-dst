@@ -5,6 +5,12 @@
       "path": "approved/sample-explainer",
       "title": "Carbon Credits, Decoded",
       "updated": "2026-12-06T20:15:36"
+    },
+    "ep02-explainer": {
+      "status": "approved",
+      "path": "approved/ep02-explainer",
+      "title": "1 Carbon Credit = 1 Tonne of… What?",
+      "updated": "2026-12-06T20:31:36"
     }
   }
 }

@@ -1,0 +1,96 @@
+1
+00:00:00,350 --> 00:00:01,519
+One credit, one tonne.
+
+2
+00:00:01,739 --> 00:00:02,789
+But one tonne of what?
+
+3
+00:00:03,009 --> 00:00:03,940
+Let's decode it.
+
+4
+00:00:04,740 --> 00:00:07,197
+The unit is one tonne of CO₂ equivalent.
+
+5
+00:00:07,417 --> 00:00:09,481
+It puts every greenhouse gas on one scale.
+
+6
+00:00:10,281 --> 00:00:12,507
+And a tonne of CO₂ is a lot of gas.
+
+7
+00:00:12,727 --> 00:00:15,412
+At room temperature it fills about 550
+
+8
+00:00:15,412 --> 00:00:18,161
+cubic metres: a cube more than 8 metres
+
+9
+00:00:18,161 --> 00:00:18,685
+wide.
+
+10
+00:00:19,485 --> 00:00:21,091
+But other gases trap more heat.
+
+11
+00:00:21,311 --> 00:00:23,956
+One tonne of methane counts as 28 tonnes
+
+12
+00:00:23,956 --> 00:00:24,571
+of CO₂.
+
+13
+00:00:24,791 --> 00:00:27,446
+Nitrous oxide? 265.
+
+14
+00:00:28,246 --> 00:00:30,016
+So capture one tonne of methane at a
+
+15
+00:00:30,016 --> 00:00:30,561
+landfill.
+
+16
+00:00:30,781 --> 00:00:32,190
+Multiply by 28.
+
+17
+00:00:32,410 --> 00:00:33,893
+That's about 28 credits.
+
+18
+00:00:34,693 --> 00:00:36,426
+And every tonne is measured against a
+
+19
+00:00:36,426 --> 00:00:36,946
+baseline.
+
+20
+00:00:37,166 --> 00:00:38,554
+What would have happened without the
+
+21
+00:00:38,554 --> 00:00:38,946
+project?
+
+22
+00:00:39,166 --> 00:00:41,068
+The verified difference becomes credits.
+
+23
+00:00:41,868 --> 00:00:43,975
+Questions about carbon credits or CORSIA?
+
+24
+00:00:44,195 --> 00:00:45,595
+Call DS Technoverse.
+
