@@ -2,7 +2,7 @@
   "id": "ep02-explainer",
   "title": "1 Carbon Credit = 1 Tonne of… What?",
   "youtube_title": "1 Carbon Credit = 1 Tonne of… What? #carboncredits",
-  "status": "approved",
+  "status": "posted",
   "exported_at": "2026-12-06T20:29:04",
   "video": "video.mp4",
   "cover": "cover.png",
@@ -30,5 +30,9 @@
     "linkedin"
   ],
   "notes": "Approve by running export.py --approve (moves to approved/). Posting jobs must read approved/ only.",
-  "approved_at": "2026-12-06T20:31:36"
+  "approved_at": "2026-12-06T20:31:36",
+  "posted_at": "2026-12-06T20:36:41+05:30",
+  "post_urls": {
+    "facebook_corsia_carbon_credits": "Buffer post 6b1579fa0d042fd288c32954 (sent 2026-12-06T15:06:41Z, Facebook reel)"
+  }
 }
