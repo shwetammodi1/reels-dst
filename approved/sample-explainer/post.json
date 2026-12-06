@@ -1,0 +1,34 @@
+{
+  "id": "sample-explainer",
+  "title": "Carbon Credits, Decoded",
+  "youtube_title": "Carbon Credits, Decoded in 45 Seconds #carboncredits",
+  "status": "approved",
+  "exported_at": "2026-12-06T20:11:35",
+  "video": "video.mp4",
+  "cover": "cover.png",
+  "subtitles": "captions.srt",
+  "captions": {
+    "instagram": "caption_instagram.txt",
+    "facebook": "caption_facebook.txt",
+    "youtube": "caption_youtube.txt",
+    "linkedin": "caption_linkedin.txt"
+  },
+  "hashtags": [
+    "#CarbonCredits",
+    "#CORSIA",
+    "#ClimateAction",
+    "#NetZero",
+    "#Sustainability",
+    "#CarbonMarkets",
+    "#ESG",
+    "#DSTechnoverse"
+  ],
+  "platforms": [
+    "instagram_reels",
+    "facebook_reels",
+    "youtube_shorts",
+    "linkedin"
+  ],
+  "notes": "Approve by running export.py --approve (moves to approved/). Posting jobs must read approved/ only.",
+  "approved_at": "2026-12-06T20:15:36"
+}

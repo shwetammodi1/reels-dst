@@ -1,0 +1,104 @@
+1
+00:00:00,350 --> 00:00:01,782
+Carbon credits, offsets,
+
+2
+00:00:01,782 --> 00:00:02,418
+net zero.
+
+3
+00:00:02,638 --> 00:00:03,893
+Everyone talks about them.
+
+4
+00:00:04,113 --> 00:00:05,098
+Let's decode them.
+
+5
+00:00:05,898 --> 00:00:08,609
+One carbon credit equals one tonne of CO₂,
+
+6
+00:00:08,609 --> 00:00:10,477
+cut or removed from the air.
+
+7
+00:00:10,697 --> 00:00:12,378
+It comes from real projects:
+
+8
+00:00:12,378 --> 00:00:14,438
+solar, forests, methane capture and
+
+9
+00:00:14,438 --> 00:00:15,197
+cookstoves.
+
+10
+00:00:15,417 --> 00:00:16,630
+Projects earn credits.
+
+11
+00:00:17,430 --> 00:00:18,875
+But credits aren't automatic.
+
+12
+00:00:19,095 --> 00:00:21,122
+An independent auditor checks the numbers.
+
+13
+00:00:21,342 --> 00:00:22,911
+A registry records each one.
+
+14
+00:00:23,131 --> 00:00:24,731
+Only then is a credit issued.
+
+15
+00:00:25,531 --> 00:00:26,869
+Programmes like Verra,
+
+16
+00:00:26,869 --> 00:00:28,954
+Gold Standard and the UN's new Paris
+
+17
+00:00:28,954 --> 00:00:30,773
+Agreement mechanism issue them.
+
+18
+00:00:31,573 --> 00:00:33,418
+Once used, a credit is retired.
+
+19
+00:00:33,638 --> 00:00:34,599
+Never resold.
+
+20
+00:00:35,399 --> 00:00:36,356
+But here's the catch.
+
+21
+00:00:36,576 --> 00:00:38,317
+Do credits replace cutting emissions?
+
+22
+00:00:38,537 --> 00:00:38,948
+No.
+
+23
+00:00:39,748 --> 00:00:40,648
+Reduce first.
+
+24
+00:00:40,868 --> 00:00:42,640
+Use credits only for what's left.
+
+25
+00:00:43,440 --> 00:00:45,509
+Need help with carbon credits or CORSIA?
+
+26
+00:00:45,729 --> 00:00:47,129
+Call DS Technoverse.
+
