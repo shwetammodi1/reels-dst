@@ -1,10 +1,10 @@
 {
   "packages": {
     "sample-explainer": {
-      "status": "approved",
-      "path": "approved/sample-explainer",
+      "status": "posted",
+      "path": "posted/sample-explainer",
       "title": "Carbon Credits, Decoded",
-      "updated": "2026-12-06T20:15:36"
+      "updated": "2026-12-08T16:51:00"
     },
     "ep02-explainer": {
       "status": "posted",

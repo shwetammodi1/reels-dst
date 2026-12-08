@@ -2,7 +2,7 @@
   "id": "sample-explainer",
   "title": "Carbon Credits, Decoded",
   "youtube_title": "Carbon Credits, Decoded in 45 Seconds #carboncredits",
-  "status": "approved",
+  "status": "posted",
   "exported_at": "2026-12-06T20:11:35",
   "video": "video.mp4",
   "cover": "cover.png",
@@ -30,5 +30,14 @@
     "linkedin"
   ],
   "notes": "Approve by running export.py --approve (moves to approved/). Posting jobs must read approved/ only.",
-  "approved_at": "2026-12-06T20:15:36"
+  "approved_at": "2026-12-06T20:15:36",
+  "posted_at": "2026-12-08T20:30:00+05:30",
+  "post_urls": {
+    "buffer_facebook_corsia": {
+      "post_id": "6b1696bf7efd394917f77e3b",
+      "status": "scheduled",
+      "due_at": "2026-12-08T20:30:00+05:30",
+      "channel": "CORSIA Carbon Credits Facebook (reel)"
+    }
+  }
 }
