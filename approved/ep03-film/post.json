@@ -1,0 +1,36 @@
+{
+  "id": "ep03-film",
+  "title": "The Forest With One Rule",
+  "youtube_title": "The Forest With One Rule 🌳 A true carbon credit story #carboncredits",
+  "status": "approved",
+  "exported_at": "2026-12-13T21:59:46",
+  "video": "video.mp4",
+  "cover": "cover.png",
+  "subtitles": "captions.srt",
+  "captions": {
+    "instagram": "caption_instagram.txt",
+    "facebook": "caption_facebook.txt",
+    "youtube": "caption_youtube.txt",
+    "linkedin": "caption_linkedin.txt"
+  },
+  "hashtags": [
+    "#CarbonCredits",
+    "#Meghalaya",
+    "#REDDplus",
+    "#Forests",
+    "#ClimateAction",
+    "#DroneIndia",
+    "#CORSIA",
+    "#Sustainability",
+    "#TrueStory",
+    "#DSTechnoverse"
+  ],
+  "platforms": [
+    "instagram_reels",
+    "facebook_reels",
+    "youtube_shorts",
+    "linkedin"
+  ],
+  "notes": "Approve by running export.py --approve (moves to approved/). Posting jobs must read approved/ only.",
+  "approved_at": "2026-12-13T21:59:46"
+}
