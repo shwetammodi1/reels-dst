@@ -27,8 +27,6 @@
   ],
   "platforms": [
     "instagram_reels",
-    "facebook_reels",
-    "youtube_shorts",
     "linkedin"
   ],
   "notes": "Approve by running export.py --approve (moves to approved/). Posting jobs must read approved/ only.",
