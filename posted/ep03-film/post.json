@@ -2,7 +2,7 @@
   "id": "ep03-film",
   "title": "The Forest With One Rule",
   "youtube_title": "The Forest With One Rule 🌳 A true carbon credit story #carboncredits",
-  "status": "approved",
+  "status": "posted",
   "exported_at": "2026-12-13T21:59:46",
   "video": "video.mp4",
   "cover": "cover.png",
@@ -30,5 +30,23 @@
     "linkedin"
   ],
   "notes": "Approve by running export.py --approve (moves to approved/). Posting jobs must read approved/ only.",
-  "approved_at": "2026-12-13T21:59:46"
+  "approved_at": "2026-12-13T21:59:46",
+  "posted_at": "2026-12-14T00:29:45",
+  "post_urls": {
+    "instagram_dstechnoverse": {
+      "url": "https://www.instagram.com/reel/Dg5k7jOB0xq/",
+      "buffer_id": "6b1eeade4e5641fbccdd3a63",
+      "status": "sent"
+    },
+    "instagram_corsiacarboncredit": {
+      "url": "https://www.instagram.com/reel/Dg5k9FGCB3N/",
+      "buffer_id": "6b1eeae9409ff9579889e797",
+      "status": "sent"
+    },
+    "linkedin_dstechnoverse": {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537954338997026817",
+      "buffer_id": "6b1eeaf45764005428957f9b",
+      "status": "sent"
+    }
+  }
 }
