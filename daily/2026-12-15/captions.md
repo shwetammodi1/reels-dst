@@ -75,7 +75,7 @@ Save this post or share it with a builder or building owner.
 ## 3. CORSIA Carbon Credits — Instagram corsiacarboncredit (6b1ee6fbce80d47a49a0f6a4)
 - Episode: Ep 13 — How airlines buy, hold and retire CORSIA credits · Format: reel 1080x1920, 44.5 s, no audio · type reel
 - Buffer: 6b2122a89bb8b8b7a6aac4ed · scheduled · 2026-12-15 19:00 IST
-- Fact check: ICAO APAC CORSIA presentation 2025 (operators buy and cancel eligible units equal to their final offsetting requirement; cancellation in a registry designated by the programme, shown on its public website); ICAO CORSIA Newsletter Aug–Sep 2026 (States notify operators of offsetting requirements; first-phase cancellation deadline 31 January 2028). Registry serial numbers and verification of the cancellation report are general knowledge, not confirmed in a source read today.
+- Fact check: ICAO APAC CORSIA presentation 2025 (operators buy and cancel eligible units equal to their final offsetting requirement; cancellation in a registry designated by the programme, shown on its public website); ICAO CORSIA Newsletter Aug–Sep 2026 (States notify operators of offsetting requirements; first-phase cancellation deadline 31 January 2028). Verified Emissions Unit Cancellation Report to the State: ICAO standardized templates page and Canadian Aviation Regulations 1000.31. Registry serial numbers (reel step 4) are general registry practice, not confirmed in a source read today.
 
 ```
 CORSIA Learning Series | Ep 13: How airlines buy, hold and retire CORSIA credits
