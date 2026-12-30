@@ -1,0 +1,12 @@
+{
+ "id": "corsia_ep24_additionality",
+ "brand": "corsia",
+ "scenes": [
+  {"shot": "forest_top", "say": "Imagine a forest that nobody plans to cut. Should it earn carbon credits?", "show": ["Should it earn", "carbon credits?"], "big": 1},
+  {"shot": "misty_ridges", "say": "Ask one question first. Would this happen anyway?", "show": ["Would it happen", "anyway?"], "big": 1},
+  {"shot": "bare_hill", "say": "A credit counts only if the project makes the difference.", "show": ["The project must", "make the difference."], "big": 1},
+  {"shot": "village_road", "say": "If the law already demands it, it is not extra.", "show": ["Already the law?", "Not extra."], "big": 1},
+  {"shot": "sunset_wing_2", "say": "That idea is called additionality. CORSIA credits must pass this test.", "show": ["It is called", "additionality."], "big": 1}
+ ],
+ "end": {"show": ["Credits that", "truly count."], "say": "Want credits that truly count? Message us on WhatsApp."}
+}
